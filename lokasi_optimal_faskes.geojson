@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "lokasi_optimal_faskes",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "NAMA_AREA": "Tambora", "KEPADATAN": "TINGGI", "RISIKO_BANJIR": "RENDAH", "AKSES_JALAN": "YA", "JARAK_FASKES": "JAUH", "SKOR_TOTAL": 12, "KESESUAIAN": "TINGGI" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 106.8, -6.13 ], [ 106.82, -6.13 ], [ 106.82, -6.148 ], [ 106.8, -6.148 ], [ 106.8, -6.13 ] ] ] } },
+{ "type": "Feature", "properties": { "NAMA_AREA": "Tambora", "KEPADATAN": "TINGGI", "RISIKO_BANJIR": "RENDAH", "AKSES_JALAN": "YA", "JARAK_FASKES": "JAUH", "SKOR_TOTAL": 12, "KESESUAIAN": "TINGGI" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 106.8, -6.13 ], [ 106.82, -6.13 ], [ 106.82, -6.148 ], [ 106.8, -6.148 ], [ 106.8, -6.13 ] ] ] } }
+]
+}
